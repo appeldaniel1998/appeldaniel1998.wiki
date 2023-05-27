@@ -16,9 +16,6 @@
  - [Image-Prosessing-Assignment-3](https://github.com/appeldaniel1998/Image-Processing-Assignment-3) - Lucas Kanade Optical flow, Image Alignment and Warping, Laplacian & Gaussian pyramids and more
  - [Image-Prosessing-Assignment-4](https://github.com/appeldaniel1998/Image-Processing-Assignment-4) - Stereo matching, Disparity Map using Normalized Correlation, Homography and Warping and more
 
-##  Android
- - [Small Business Management App (ABM)](https://github.com/appeldaniel1998/ABM-Improved)
-
 
 ## Java + Python
 [Bayesian Network](https://github.com/appeldaniel1998/Bayesian_Network) - Implementation of the Bayes Ball algorithm and the Bayesian Network calculations in Java.
