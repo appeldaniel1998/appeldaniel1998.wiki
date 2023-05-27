@@ -33,11 +33,11 @@
 
 
 ## C++
-[C++ Course Assignment 1](https://github.com/appeldaniel1998/Software-Systems-2-Assignment-1)
-[C++ Course Assignment 2](https://github.com/appeldaniel1998/Software-Systems-2-Assignment-2)
-[C++ Course Assignment 3](https://github.com/appeldaniel1998/Software-Systems-2-Assignment-3)
-[C++ Course Assignment 4](https://github.com/appeldaniel1998/Software-Systems-2-Assignment-4)
-[C++ Course Assignment 5](https://github.com/appeldaniel1998/Software-Systems-2-Assignment-5)
+ - [C++ Course Assignment 1](https://github.com/appeldaniel1998/Software-Systems-2-Assignment-1)
+ - [C++ Course Assignment 2](https://github.com/appeldaniel1998/Software-Systems-2-Assignment-2)
+ - [C++ Course Assignment 3](https://github.com/appeldaniel1998/Software-Systems-2-Assignment-3)
+ - [C++ Course Assignment 4](https://github.com/appeldaniel1998/Software-Systems-2-Assignment-4)
+ - [C++ Course Assignment 5](https://github.com/appeldaniel1998/Software-Systems-2-Assignment-5)
 
 ## Unreal Engine
  - Plugin for Unreal Engine to integrate simulations into python development (e.g. using AI and ML) - [Python](https://github.com/appeldaniel1998/Unreal_Engine_Plugin_Python)/[Unreal Engine](https://github.com/appeldaniel1998/Unreal_Engine_Plugin_UE)
