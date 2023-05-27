@@ -18,11 +18,11 @@
 
 
 ## Java + Python
-[Bayesian Network](https://github.com/appeldaniel1998/Bayesian_Network) - Implementation of the Bayes Ball algorithm and the Bayesian Network calculations in Java.
-[OOP Assignment 0 ????????](https://github.com/appeldaniel1998/OOP-Assignment-0)
-[OOP Assignment 2 ????????](https://github.com/appeldaniel1998/OOP-Ex2)
-[OOP Assignment 3](https://github.com/appeldaniel1998/Graphs-Algorithms) - Directed graph algorithms implementation in Python
-[OOP Assignment 4](https://github.com/appeldaniel1998/OOP-Assignment-4) - Using directed graphs and various algorithms, implement a "game"
+ - [Bayesian Network](https://github.com/appeldaniel1998/Bayesian_Network) - Implementation of the Bayes Ball algorithm and the Bayesian Network calculations in Java.
+ - [OOP Assignment 0 ????????](https://github.com/appeldaniel1998/OOP-Assignment-0)
+ - [OOP Assignment 2 ????????](https://github.com/appeldaniel1998/OOP-Ex2)
+ - [OOP Assignment 3](https://github.com/appeldaniel1998/Graphs-Algorithms) - Directed graph algorithms implementation in Python
+ - [OOP Assignment 4](https://github.com/appeldaniel1998/OOP-Assignment-4) - Using directed graphs and various algorithms, implement a "game"
 
 
 ## C
